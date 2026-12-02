@@ -1,0 +1,28 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-cluster"
+kind = "service"
+version = "0.1.0"
+format = "cargo"
+id = "sigmaos-cluster"
+license = "GPL-3.0-or-later"
+description = "Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters."
+
+[component.metadata]
+category = "distributed-systems"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["cluster-membership", "leader-election"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "9 unit tests covering join/heartbeat/leader/replay"
+next_milestone = "Integration with SigmaOS-update-system for cluster-wide updates"
+
+# ---
