@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cluster-maintenance
-description: Maintain SigmaOS-cluster (distributed-systems): Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters.
+description: "Maintain SigmaOS-cluster (distributed-systems): Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters."
 ---
 
 # SigmaOS-cluster Maintenance & Parity Skill
