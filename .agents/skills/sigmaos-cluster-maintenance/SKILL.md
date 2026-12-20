@@ -16,7 +16,7 @@ Use this skill whenever modifying `SigmaOS-cluster` code, tests, manifests, or d
 | **Description** | Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters. |
 | **Version** | 0.1.0 |
 | **Kind** | service |
-| **Category** | Utilities |
+| **Category** | distributed-systems |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not recorded |
@@ -44,9 +44,11 @@ Use this skill whenever modifying `SigmaOS-cluster` code, tests, manifests, or d
 
 ### 3.2 Component-Specific Rules
 
-### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+### System Services Rules
+- **Init Agnostic:** Support swappable init backends (systemd, OpenRC, runit, s6) via COMPONENT.toml contracts.
+- **Service Isolation:** Each service runs in its own process group with least-privilege defaults.
+- **Dependency Ordering:** Declare service start/stop ordering explicitly; no implicit coupling.
+- **Health Checks:** Every service exposes a status/health endpoint for the supervisor.
 
 ### 3.3 Build & Test Commands
 
@@ -60,7 +62,7 @@ Compare this component against open-source operating system equivalents. Never s
 
 | Competitor OS | Equivalent Feature | SigmaOS Status | Gap | Action |
 |---------------|-------------------|----------------|-----|--------|
-| GNU coreutils | CLI utilities | Multiple repos exist | `--json` output, deterministic exit codes | Add `--json` to all CLI tools |
+| Open-source OS equivalent | Core functionality | See STATUS.md | No competitor gap analysis recorded | Complete gap analysis for this component |
 
 ## 5. Verification Gate (before any commit)
 
