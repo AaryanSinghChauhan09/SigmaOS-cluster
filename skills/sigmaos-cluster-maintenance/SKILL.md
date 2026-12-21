@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-cluster` code, tests, manifests, or d
 | **Category** | distributed-systems |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "cluster-membership", "leader-election" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Stable
+- **Test Evidence:** 9 unit tests covering join/heartbeat/leader/replay
+- **Next Milestone:** Integration with SigmaOS-update-system for cluster-wide updates
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ a3923d1; clean, pushed
 
 ## 3. Rules & Guidelines
 
