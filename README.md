@@ -15,6 +15,20 @@ Integration with SigmaOS-update-system for cluster-wide updates
 
 9 unit tests covering join/heartbeat/leader/replay
 
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release --
+# or install: cargo install --path .
+```
+
+## What's next
+
+- Declared next milestone: Integration with SigmaOS-update-system for cluster-wide updates
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
