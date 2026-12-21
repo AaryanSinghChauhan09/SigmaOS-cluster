@@ -1,6 +1,6 @@
 # SigmaOS-cluster Component Wiki
 
-Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters.
+Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters
 
 ## Overview
 
