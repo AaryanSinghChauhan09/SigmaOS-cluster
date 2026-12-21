@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-cluster
 - **Description:** Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters.
-- **Implementation:** Rust crate — 2 source file(s), ~384 LOC
+- **Implementation:** Rust — 2 source file(s), ~384 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
