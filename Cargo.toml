@@ -3,7 +3,7 @@ name = "sigmaos_cluster"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Distributed node registry and cluster membership for SigmaOS"
+description = "Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters."
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-cluster"
 
 [lib]
