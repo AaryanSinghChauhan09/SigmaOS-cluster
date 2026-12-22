@@ -6,7 +6,7 @@ Distributed node registry, heartbeat tracking, and deterministic leader election
 
 SigmaOS-cluster is a SigmaOS component. **Kind:** service · **Category:** distributed-systems
 
-**Provides:** `cluster-membership` `leader-election`
+**Provides:** `cluster-membership`, `leader-election`
 
 **Depends on:** (none)
 
